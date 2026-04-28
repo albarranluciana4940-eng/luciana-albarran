@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choele Choel - Valle Medio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.0/css/bulma.min.css">
+    
+    <style>
+        
+        .uniform-image-container {
+            width: 100%;
+           
+            aspect-ratio: 4 / 3; 
+            overflow: hidden; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+        }
+
+        .uniform-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            object-position: center; 
+            display: block;
+        }
+        
+        
+        .equal-height {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .equal-height .card-content {
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero is-link is-bold">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title">Choele Choel: Paisaje de Ruta</h1>
+                <h2 class="subtitle">Una mirada al Valle Medio rionegrino</h2>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            
+                <div class="columns is-multiline">
+                    
+                    <div class="column is-4">
+                        <div class="card equal-height">
+                            <div class="card-content">
+                                <div class="content">
+                                    <hp class="title is-4">Ubicación y Ambiente</p>
+                                    <p class="subtitle is-6">Coordenadas: -39.268, -65.666</p>
+                                    <p>Captura de la Ruta Nacional 22. Predomina el verde intenso del valle contrastando con la estepa circundante y el cielo azul.</p>
+                                    
+                                    <audio id="paisajeAudio">
+                                        <source src="audio/ruta-audio.mp3" type="audio/mpeg">
+                                        Tu navegador no soporta audio HTML5.
+                                    </audio>
+                                    <button class="button is-info is-fullwidth is-medium mt-4" onclick="document.getElementById('paisajeAudio').play()">
+                                        🔊 Escuchar Ambiente (40s)
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-4">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="uniform-image-container">
+                                    <img src="img/parque.jpeg" alt="Parque verde con palmeras en Choele Choel, Río Negro">
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="column is-4">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="uniform-image-container">
+                                    <img src="img/isala.jpeg" alt="Vista del Río Negro y la costa verde frondosa">
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="column is-4">
+                        <div class="card">
+                            <div class="card-image">
+                                <figure class="uniform-image-container">
+                                    <img src="img/ruta.jpeg" alt="Edificio del Casino Río en Choele Choel desde la ruta">
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    </div> </div>
+    </section>
+
+    <footer class="footer">
+        <div class="content has-text-centered">
+            <p>
+                <strong>Proyecto 4</strong> por Albarran Luciana - 2026<br>
+                Analista Multimedial en Marketing Digital | CEAER
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
